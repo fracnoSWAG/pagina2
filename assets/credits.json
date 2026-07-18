@@ -1,0 +1,46 @@
+{
+  "hero": {
+    "src": "assets/img/hero.webp",
+    "title": "Supreme Court Of The United States",
+    "creator": "Jesse Collins",
+    "creator_url": "https://500px.com/jtc",
+    "license": "by",
+    "license_version": "3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=71470659",
+    "source": "wikimedia"
+  },
+  "balanza": {
+    "src": "assets/img/balanza.webp",
+    "title": "Scales of Justice — Brisbane Supreme Court",
+    "creator": "Sheba_Also",
+    "creator_url": "https://www.flickr.com/photos/34534185@N00",
+    "license": "by-sa",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/34534185@N00/108279806",
+    "source": "flickr"
+  },
+  "escritura": {
+    "src": "assets/img/escritura.webp",
+    "title": "Hand holding pen, signing a document",
+    "creator": "Unknown (public domain)",
+    "creator_url": null,
+    "license": "cc0",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://www.rawpixel.com/image/5903963/photo-image-background-public-domain-hand",
+    "source": "rawpixel"
+  },
+  "tribunal": {
+    "src": "assets/img/tribunal.webp",
+    "title": "Palacio de Justicia, Córdoba (Argentina)",
+    "creator": "User:Cordobes (Wikimedia Commons)",
+    "creator_url": null,
+    "license": "by-sa",
+    "license_version": "3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=1488450",
+    "source": "wikimedia"
+  }
+}
